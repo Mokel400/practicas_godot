@@ -16,6 +16,12 @@ position = Vector2(128, 594)
 [node name="SueloX6" parent="." unique_id=1130910021 instance=ExtResource("1_wx555")]
 position = Vector2(448, 594)
 
+[node name="SueloX7" parent="." unique_id=1065973096 instance=ExtResource("1_wx555")]
+position = Vector2(2859, 588)
+
+[node name="SueloX8" parent="." unique_id=1441467098 instance=ExtResource("1_wx555")]
+position = Vector2(2539, 588)
+
 [node name="Plataforma" parent="." unique_id=1814818084 instance=ExtResource("2_xkxn8")]
 position = Vector2(691, 482)
 

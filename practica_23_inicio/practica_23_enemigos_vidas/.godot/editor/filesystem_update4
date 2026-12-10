@@ -1,0 +1,4 @@
+res://escenas/enemigo.tscn
+res://scripts/enemigo.gd
+res://escenas/mundo.tscn
+res://scripts/mundo.gd
